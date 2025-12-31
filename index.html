@@ -1,0 +1,2479 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>50岁女性左肩多因素病变综合诊治与康复方案</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10.6.1/dist/mermaid.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'sage': {
+                            50: '#f6f7f6',
+                            100: '#e3e7e3',
+                            200: '#c7d0c7',
+                            300: '#a4b2a4',
+                            400: '#7d917d',
+                            500: '#5f7a5f',
+                            600: '#4a614a',
+                            700: '#3d4f3d',
+                            800: '#334133',
+                            900: '#2d372d',
+                        },
+                        'teal': {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            200: '#99f6e4',
+                            300: '#5eead4',
+                            400: '#2dd4bf',
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            700: '#0f766e',
+                            800: '#115e59',
+                            900: '#134e4a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #f6f7f6 0%, #e3e7e3 50%, #c7d0c7 100%);
+        }
+        .text-shadow {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .hover-lift {
+            transition: transform 0.2s ease-in-out;
+        }
+        .hover-lift:hover {
+            transform: translateY(-2px);
+        }
+        .citation-link {
+            color: #0d9488;
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid #0d9488;
+        }
+        .citation-link:hover {
+            background-color: #ccfbf1;
+            border-bottom: 2px solid #0d9488;
+        }
+        .toc-fixed {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 280px;
+            height: 100vh;
+            background: white;
+            border-right: 1px solid #e5e7eb;
+            z-index: 1000;
+            overflow-y: auto;
+            padding: 2rem 1.5rem;
+            box-shadow: 2px 0 10px rgba(0,0,0,0.05);
+        }
+        .main-content {
+            margin-left: 280px;
+            min-height: 100vh;
+        }
+        .toc-link {
+            display: block;
+            padding: 0.5rem 0;
+            color: #6b7280;
+            text-decoration: none;
+            font-size: 0.875rem;
+            font-weight: 400;
+            border-left: 2px solid transparent;
+            padding-left: 1rem;
+            margin-left: -1rem;
+            transition: all 0.2s ease;
+        }
+        .toc-link:hover, .toc-link.active {
+            color: #0d9488;
+            border-left-color: #0d9488;
+            background-color: #f0fdfa;
+        }
+        .toc-link.level-2 {
+            padding-left: 1.5rem;
+            margin-left: -1rem;
+            font-size: 0.8rem;
+        }
+        .toc-link.level-3 {
+            padding-left: 2rem;
+            margin-left: -1rem;
+            font-size: 0.75rem;
+        }
+        @media (max-width: 1024px) {
+            .toc-fixed {
+                transform: translateX(-100%);
+                transition: transform 0.3s ease;
+            }
+            .toc-fixed.open {
+                transform: translateX(0);
+            }
+            .main-content {
+                margin-left: 0;
+            }
+        }
+        
+        /* Mermaid chart styling */
+        .mermaid-container {
+            display: flex;
+            justify-content: center;
+            min-height: 300px;
+            max-height: 800px;
+            background: #ffffff;
+            border: 2px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 30px;
+            margin: 30px 0;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mermaid-container .mermaid {
+            width: 100%;
+            max-width: 100%;
+            height: 100%;
+            cursor: grab;
+            transition: transform 0.3s ease;
+            transform-origin: center center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            touch-action: none; /* 防止触摸设备上的默认行为 */
+            -webkit-user-select: none; /* 防止文本选择 */
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        .mermaid-container .mermaid svg {
+            max-width: 100%;
+            height: 100%;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .mermaid-container .mermaid:active {
+            cursor: grabbing;
+        }
+
+        .mermaid-container.zoomed .mermaid {
+            height: 100%;
+            width: 100%;
+            cursor: grab;
+        }
+
+        .mermaid-controls {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            display: flex;
+            gap: 10px;
+            z-index: 20;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 8px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .mermaid-control-btn {
+            background: #ffffff;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            padding: 10px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            color: #374151;
+            font-size: 14px;
+            min-width: 36px;
+            height: 36px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .mermaid-control-btn:hover {
+            background: #f8fafc;
+            border-color: #3b82f6;
+            color: #3b82f6;
+            transform: translateY(-1px);
+        }
+
+        .mermaid-control-btn:active {
+            transform: scale(0.95);
+        }
+
+        /* 自定义 Mermaid 主题样式 - 确保良好的对比度 */
+        .mermaid .node rect,
+        .mermaid .node circle,
+        .mermaid .node ellipse,
+        .mermaid .node polygon {
+            fill: #ffffff !important;
+            stroke: #334155 !important;
+            stroke-width: 2px !important;
+            filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.1));
+        }
+        
+        .mermaid .node .label {
+            color: #1e293b !important;
+            font-weight: 600 !important;
+            font-size: 13px !important;
+            font-family: 'Inter', sans-serif !important;
+            text-shadow: 0 1px 2px rgba(255, 255, 255, 0.8);
+        }
+        
+        .mermaid .edgePath .path {
+            stroke: #475569 !important;
+            stroke-width: 2.5px !important;
+            fill: none !important;
+        }
+        
+        .mermaid .edgeLabel {
+            background-color: #ffffff !important;
+            color: #374151 !important;
+            font-weight: 500 !important;
+            font-size: 11px !important;
+            padding: 4px 8px !important;
+            border-radius: 4px !important;
+            border: 1px solid #e2e8f0 !important;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+            font-family: 'Inter', sans-serif !important;
+        }
+        
+        /* 不同节点类型的对比色方案 */
+        .mermaid .node[id*="A"] rect,
+        .mermaid .node[id*="A"] circle,
+        .mermaid .node[id*="A"] polygon {
+            fill: #fef2f2 !important;
+            stroke: #dc2626 !important;
+        }
+        
+        .mermaid .node[id*="A"] .label {
+            color: #7f1d1d !important;
+            font-weight: 700 !important;
+        }
+        
+        .mermaid .node[id*="B"] rect,
+        .mermaid .node[id*="C"] rect,
+        .mermaid .node[id*="D"] rect,
+        .mermaid .node[id*="B"] circle,
+        .mermaid .node[id*="C"] circle,
+        .mermaid .node[id*="D"] circle,
+        .mermaid .node[id*="B"] polygon,
+        .mermaid .node[id*="C"] polygon,
+        .mermaid .node[id*="D"] polygon {
+            fill: #f0f9ff !important;
+            stroke: #0284c7 !important;
+        }
+        
+        .mermaid .node[id*="B"] .label,
+        .mermaid .node[id*="C"] .label,
+        .mermaid .node[id*="D"] .label {
+            color: #0c4a6e !important;
+            font-weight: 600 !important;
+        }
+        
+        .mermaid .node[id*="E"] rect,
+        .mermaid .node[id*="F"] rect,
+        .mermaid .node[id*="G"] rect,
+        .mermaid .node[id*="H"] rect,
+        .mermaid .node[id*="E"] circle,
+        .mermaid .node[id*="F"] circle,
+        .mermaid .node[id*="G"] circle,
+        .mermaid .node[id*="H"] circle,
+        .mermaid .node[id*="E"] polygon,
+        .mermaid .node[id*="F"] polygon,
+        .mermaid .node[id*="G"] polygon,
+        .mermaid .node[id*="H"] polygon {
+            fill: #f0fdf4 !important;
+            stroke: #16a34a !important;
+        }
+        
+        .mermaid .node[id*="E"] .label,
+        .mermaid .node[id*="F"] .label,
+        .mermaid .node[id*="G"] .label,
+        .mermaid .node[id*="H"] .label {
+            color: #14532d !important;
+            font-weight: 600 !important;
+        }
+        
+        /* 确保所有文本都有足够的对比度 */
+        .mermaid text {
+            fill: #1e293b !important;
+            font-family: 'Inter', sans-serif !important;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 1024px) {
+            .mermaid-control-btn:not(.reset-zoom) {
+                display: none;
+            }
+            .mermaid-controls {
+                top: auto;
+                bottom: 15px;
+                right: 15px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            /* Hero section adjustments */
+            #hero .grid {
+                grid-template-columns: 1fr !important;
+            }
+            
+            #hero h1 {
+                font-size: 2.5rem !important;
+                line-height: 1.2 !important;
+            }
+            
+            #hero p {
+                font-size: 1rem !important;
+            }
+            
+            /* Key highlights adjustments */
+            .grid.grid-cols-2 {
+                grid-template-columns: 1fr !important;
+            }
+            
+            /* Mermaid diagram adjustments */
+            .mermaid-container {
+                padding: 15px !important;
+                overflow-x: auto !important;
+            }
+            
+            /* Ensure all images are responsive */
+            img {
+                max-width: 100% !important;
+                height: auto !important;
+            }
+        }
+    </style>
+  <base target="_blank">
+</head>
+
+  <body class="bg-gray-50 font-sans text-gray-800 leading-relaxed">
+
+    <!-- Fixed Table of Contents -->
+    <nav class="toc-fixed">
+      <div class="mb-8">
+        <h3 class="text-lg font-bold text-sage-700 mb-4">目录导航</h3>
+        <div class="space-y-1">
+          <a href="#hero" class="toc-link">概述与诊断</a>
+          <a href="#diagnosis" class="toc-link">病情评估与诊断分析</a>
+          <a href="#core-diagnosis" class="toc-link level-2">核心诊断：粘连性肩关节囊炎</a>
+          <a href="#comorbidities" class="toc-link level-2">合并症评估</a>
+          <a href="#functional-assessment" class="toc-link level-2">功能受限评估</a>
+          <a href="#treatment-strategy" class="toc-link">多学科综合治疗策略</a>
+          <a href="#treatment-goals" class="toc-link level-2">治疗目标与原则</a>
+          <a href="#medication" class="toc-link level-2">药物治疗</a>
+          <a href="#physical-therapy" class="toc-link level-2">物理因子治疗</a>
+          <a href="#interventional" class="toc-link level-2">介入与手术治疗</a>
+          <a href="#tcm" class="toc-link level-2">中医治疗</a>
+          <a href="#rehabilitation" class="toc-link">规范化康复锻炼方案</a>
+          <a href="#rehab-principles" class="toc-link level-2">康复锻炼总原则</a>
+          <a href="#staged-plan" class="toc-link level-2">分阶段康复锻炼计划</a>
+          <a href="#specific-exercises" class="toc-link level-2">具体康复训练动作</a>
+          <a href="#follow-up" class="toc-link">随访与预后</a>
+          <a href="#follow-up-plan" class="toc-link level-2">定期随访计划</a>
+          <a href="#prognosis" class="toc-link level-2">预后评估</a>
+        </div>
+      </div>
+
+      <div class="border-t pt-4">
+        <p class="text-xs text-gray-500 mb-2">快速访问</p>
+        <div class="space-y-1">
+          <a href="#key-highlights" class="text-xs text-teal-600 hover:text-teal-700">关键要点</a>
+          <a href="#treatment-overview" class="text-xs text-teal-600 hover:text-teal-700">治疗方案概览</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+      <!-- Hero Section -->
+      <section id="hero" class="hero-gradient min-h-screen flex items-center">
+        <div class="container mx-auto px-4 sm:px-8 py-16">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12 items-center">
+            <!-- Left Column - Title and Key Info -->
+            <div class="space-y-8">
+              <div class="space-y-4">
+                <div class="inline-block px-4 py-2 bg-teal-100 text-teal-700 rounded-full text-sm font-medium">
+                  多学科综合诊治方案
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-black text-sage-800 leading-tight text-shadow">
+                  50岁女性左肩
+                  <br/>
+                  <span class="italic text-teal-700">多因素病变</span>
+                  <br/>
+                  综合诊治与康复
+                </h1>
+                <p class="text-lg sm:text-xl text-sage-600 leading-relaxed">
+                  针对粘连性肩关节囊炎合并关节退行性变、骨髓水肿、肌腱损伤及肩锁关节炎的规范化治疗方案
+                </p>
+              </div>
+
+              <!-- Key Highlights -->
+              <div id="key-highlights" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="bg-white p-4 rounded-lg shadow-sm hover-lift">
+                  <div class="flex items-center space-x-3">
+                    <div class="w-3 h-3 bg-red-400 rounded-full"></div>
+                    <span class="text-sm font-medium text-gray-700">核心诊断</span>
+                  </div>
+                  <p class="text-xs text-gray-600 mt-1">粘连性肩关节囊炎（冻结肩）</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-sm hover-lift">
+                  <div class="flex items-center space-x-3">
+                    <div class="w-3 h-3 bg-blue-400 rounded-full"></div>
+                    <span class="text-sm font-medium text-gray-700">临床分期</span>
+                  </div>
+                  <p class="text-xs text-gray-600 mt-1">疼痛与僵硬并存的&#34;僵硬期&#34;</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-sm hover-lift">
+                  <div class="flex items-center space-x-3">
+                    <div class="w-3 h-3 bg-green-400 rounded-full"></div>
+                    <span class="text-sm font-medium text-gray-700">治疗策略</span>
+                  </div>
+                  <p class="text-xs text-gray-600 mt-1">多学科协作、分阶段、个体化</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-sm hover-lift">
+                  <div class="flex items-center space-x-3">
+                    <div class="w-3 h-3 bg-purple-400 rounded-full"></div>
+                    <span class="text-sm font-medium text-gray-700">康复重点</span>
+                  </div>
+                  <p class="text-xs text-gray-600 mt-1">规范化康复锻炼为核心</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column - Visual Element -->
+            <div class="relative">
+              <img src="https://kimi-web-img.moonshot.cn/imagegen/20251231/02176718665792443cc1cf6ced7e437334ae832707c282631ddd1_0.jpeg" alt="肩关节解剖结构示意图" class="w-full max-w-full h-auto rounded-2xl shadow-2xl" size="large" aspect="wide" style="linedrawing" query="肩关节解剖示意图" referrerpolicy="no-referrer" data-modified="1" data-score="0.00"/>
+              <div class="absolute inset-0 bg-gradient-to-t from-sage-800/20 to-transparent rounded-2xl"></div>
+              <div class="absolute bottom-4 sm:bottom-6 left-4 sm:left-6 right-4 sm:right-6">
+                <div class="bg-white/90 backdrop-blur-sm rounded-lg p-3 sm:p-4">
+                  <h3 class="text-sm font-semibold text-sage-800 mb-2">治疗理念</h3>
+                  <p class="text-xs text-sage-600">通过多学科协作，实现从疼痛控制到功能恢复的全方位治疗</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Treatment Overview -->
+      <section id="treatment-overview" class="py-16 bg-white">
+        <div class="container mx-auto px-8">
+          <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+              <h2 class="text-3xl font-serif font-bold text-sage-800 mb-4">综合治疗策略概览</h2>
+              <p class="text-lg text-sage-600">遵循多学科协作、分阶段、个体化的治疗原则</p>
+            </div>
+
+            <div class="bg-sage-50 rounded-2xl p-8 mb-8">
+              <div class="prose prose-lg max-w-none">
+                <p class="text-sage-700 leading-relaxed mb-6">
+                  针对该50岁女性患者复杂的左肩多因素病变，核心诊断为<strong>粘连性肩关节囊炎（冻结肩）</strong>，并合并关节退行性变、骨髓水肿、冈上肌腱损伤及肩锁关节炎。其病情正处于<strong>疼痛与僵硬并存的&#34;僵硬期&#34;</strong>。
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                  <div class="bg-white rounded-lg p-6 shadow-sm">
+                    <h4 class="text-lg font-semibold text-sage-800 mb-3 flex items-center">
+                      <i class="fas fa-pills text-teal-600 mr-2"></i>
+                      缓解疼痛与炎症
+                    </h4>
+                    <p class="text-sage-600 text-sm">口服或外用NSAIDs，超声引导下关节腔内皮质类固醇注射，快速控制炎症，打破&#34;疼痛-制动-粘连&#34;恶性循环</p>
+                  </div>
+
+                  <div class="bg-white rounded-lg p-6 shadow-sm">
+                    <h4 class="text-lg font-semibold text-sage-800 mb-3 flex items-center">
+                      <i class="fas fa-dumbbell text-teal-600 mr-2"></i>
+                      恢复关节活动度
+                    </h4>
+                    <p class="text-sage-600 text-sm">系统康复锻炼，物理治疗师关节松动术，患者主动牵伸训练，顽固性粘连可考虑手法松解术</p>
+                  </div>
+
+                  <div class="bg-white rounded-lg p-6 shadow-sm">
+                    <h4 class="text-lg font-semibold text-sage-800 mb-3 flex items-center">
+                      <i class="fas fa-heartbeat text-teal-600 mr-2"></i>
+                      处理合并症
+                    </h4>
+                    <p class="text-sage-600 text-sm">冈上肌腱损伤加强肩袖肌群训练，骨髓水肿避免过度负重，肩锁关节炎局部注射或外用药物</p>
+                  </div>
+
+                  <div class="bg-white rounded-lg p-6 shadow-sm">
+                    <h4 class="text-lg font-semibold text-sage-800 mb-3 flex items-center">
+                      <i class="fas fa-chart-line text-teal-600 mr-2"></i>
+                      规范化康复锻炼
+                    </h4>
+                    <p class="text-sage-600 text-sm">分阶段进行，从疼痛期轻柔活动到僵硬期牵伸松解，再到缓解期力量与功能训练</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Diagnosis Section -->
+      <section id="diagnosis" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-8">
+          <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+              <h2 class="text-3xl font-serif font-bold text-sage-800 mb-4">病情评估与诊断分析</h2>
+              <p class="text-lg text-sage-600">全面系统的评估与精准的诊断是制定有效治疗方案的基础</p>
+            </div>
+
+            <!-- Core Diagnosis -->
+            <div id="core-diagnosis" class="mb-16">
+              <h3 class="text-2xl font-serif font-bold text-sage-800 mb-8">核心诊断：粘连性肩关节囊炎（冻结肩）</h3>
+
+              <div class="grid lg:grid-cols-2 gap-8 mb-8">
+                <div class="bg-white rounded-xl p-8 shadow-sm">
+                  <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                    <i class="fas fa-microscope text-teal-600 mr-3"></i>
+                    病理机制：炎症与纤维化
+                  </h4>
+                  <div class="space-y-4 text-sm">
+                    <div class="border-l-4 border-red-200 pl-4">
+                      <h5 class="font-medium text-sage-700">炎症启动阶段</h5>
+                      <p class="text-sage-600 mt-1">关节囊内显著滑膜炎，T细胞、巨噬细胞浸润，释放IL-1β、TNF-α等促炎因子</p>
+                    </div>
+                    <div class="border-l-4 border-orange-200 pl-4">
+                      <h5 class="font-medium text-sage-700">纤维化进程</h5>
+                      <p class="text-sage-600 mt-1">成纤维细胞过度激活，转化为肌成纤维细胞，大量产生I型和III型胶原蛋白</p>
+                    </div>
+                    <div class="border-l-4 border-yellow-200 pl-4">
+                      <h5 class="font-medium text-sage-700">挛缩与粘连</h5>
+                      <p class="text-sage-600 mt-1">肌成纤维细胞持续收缩，异常ECM过度沉积，关节囊挛缩，关节腔容积缩小</p>
+                    </div>
+                    <div class="border-l-4 border-purple-200 pl-4">
+                      <h5 class="font-medium text-sage-700">神经敏化</h5>
+                      <p class="text-sage-600 mt-1">新生血管伴随新生神经，导致痛觉过敏和夜间剧痛</p>
+                    </div>
+                  </div>
+                  <p class="text-xs text-sage-500 mt-4">
+                    参考文献：<a href="https://www.haodf.com/citiao/jibing-jianzhouyan.html" class="citation-link" target="_blank">好大夫在线-肩周炎</a>
+                  </p>
+                </div>
+
+                <div class="bg-white rounded-xl p-8 shadow-sm">
+                  <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                    <i class="fas fa-calendar-alt text-teal-600 mr-3"></i>
+                    临床分期与特点
+                  </h4>
+                  <div class="space-y-4">
+                    <div class="bg-red-50 rounded-lg p-4">
+                      <div class="flex items-center justify-between mb-2">
+                        <h5 class="font-medium text-red-800">疼痛期/冻结期</h5>
+                        <span class="text-xs text-red-600 bg-red-100 px-2 py-1 rounded">2-9个月</span>
+                      </div>
+                      <p class="text-sm text-red-700">剧烈疼痛，持续性深在性，夜间尤重，活动度开始丧失</p>
+                    </div>
+                    <div class="bg-orange-50 rounded-lg p-4">
+                      <div class="flex items-center justify-between mb-2">
+                        <h5 class="font-medium text-orange-800">僵硬期/冻结期</h5>
+                        <span class="text-xs text-orange-600 bg-orange-100 px-2 py-1 rounded">4-12个月</span>
+                      </div>
+                      <p class="text-sm text-orange-700">疼痛减轻但僵硬达峰，活动严重受限，关节囊显著增厚</p>
+                    </div>
+                    <div class="bg-green-50 rounded-lg p-4">
+                      <div class="flex items-center justify-between mb-2">
+                        <h5 class="font-medium text-green-800">缓解期/解冻期</h5>
+                        <span class="text-xs text-green-600 bg-green-100 px-2 py-1 rounded">5-24个月</span>
+                      </div>
+                      <p class="text-sm text-green-700">活动度逐渐改善，疼痛和僵硬感消退，功能逐步恢复</p>
+                    </div>
+                  </div>
+                  <div class="mt-4 p-4 bg-teal-50 rounded-lg">
+                    <p class="text-sm text-teal-800">
+                      <i class="fas fa-info-circle mr-2"></i>
+                      <strong>当前患者状态：</strong>根据&#34;疼痛近一年，近期加重，手上举梳头疼痛、不能后伸&#34;的症状，判断处于<strong>僵硬期</strong>
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="bg-white rounded-xl p-8 shadow-sm">
+                <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                  <i class="fas fa-search text-teal-600 mr-3"></i>
+                  鉴别诊断要点
+                </h4>
+                <div class="grid md:grid-cols-2 gap-6">
+                  <div class="space-y-3">
+                    <div class="flex items-start space-x-3">
+                      <div class="w-2 h-2 bg-red-400 rounded-full mt-2"></div>
+                      <div>
+                        <h5 class="font-medium text-sage-700">肩袖撕裂</h5>
+                        <p class="text-sm text-sage-600">疼痛弧综合征（60°-120°），MRI显示肌腱完整性</p>
+                      </div>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                      <div class="w-2 h-2 bg-blue-400 rounded-full mt-2"></div>
+                      <div>
+                        <h5 class="font-medium text-sage-700">颈椎病</h5>
+                        <p class="text-sm text-sage-600">颈部不适，被动活动度正常，神经根受压症状</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="space-y-3">
+                    <div class="flex items-start space-x-3">
+                      <div class="w-2 h-2 bg-green-400 rounded-full mt-2"></div>
+                      <div>
+                        <h5 class="font-medium text-sage-700">骨关节炎</h5>
+                        <p class="text-sm text-sage-600">X光显示关节间隙狭窄、骨赘形成</p>
+                      </div>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                      <div class="w-2 h-2 bg-purple-400 rounded-full mt-2"></div>
+                      <div>
+                        <h5 class="font-medium text-sage-700">钙化性肌腱炎</h5>
+                        <p class="text-sm text-sage-600">影像学显示特征性钙化灶</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <p class="text-xs text-sage-500 mt-4">
+                  参考文献：<a href="https://www.cn-healthcare.com/articlewm/20251013/content-1658930.html" class="citation-link" target="_blank">中国医疗健康网-肩袖损伤</a>
+                </p>
+              </div>
+            </div>
+
+            <!-- Comorbidities -->
+            <div id="comorbidities" class="mb-16">
+              <h3 class="text-2xl font-serif font-bold text-sage-800 mb-8">合并症评估</h3>
+
+              <div class="grid lg:grid-cols-2 gap-8">
+                <div class="space-y-6">
+                  <div class="bg-white rounded-xl p-6 shadow-sm">
+                    <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                      <i class="fas fa-bone text-teal-600 mr-3"></i>
+                      左肩关节退行性变（骨关节炎）
+                    </h4>
+                    <div class="space-y-3 text-sm">
+                      <div class="bg-sage-50 rounded-lg p-3">
+                        <h5 class="font-medium text-sage-700 mb-1">病理特征</h5>
+                        <p class="text-sage-600">关节软骨退变、骨质增生、滑膜炎症</p>
+                      </div>
+                      <div class="bg-sage-50 rounded-lg p-3">
+                        <h5 class="font-medium text-sage-700 mb-1">临床表现</h5>
+                        <p class="text-sage-600">活动后疼痛加重，休息后缓解，晨僵（&lt;30分钟）</p>
+                      </div>
+                      <div class="bg-sage-50 rounded-lg p-3">
+                        <h5 class="font-medium text-sage-700 mb-1">治疗原则</h5>
+                        <p class="text-sage-600">阶梯化管理：非药物→药物→关节腔注射</p>
+                      </div>
+                    </div>
+                    <p class="text-xs text-sage-500 mt-3">
+                      参考文献：<a href="https://www.huasan.net/wp-content/uploads/2025/03/0%E9%AA%A8%E5%85%B3%E8%8A%82%E7%82%8E%E4%B8%B4%E5%BA%8A%E8%8D%AF%E7%89%A9%E6%B2%BB%E7%96%97%E4%B8%93%E5%AE%B6%E5%85%B1%E8%AF%86.pdf" class="citation-link" target="_blank">骨关节炎临床药物治疗专家共识</a>
+                    </p>
+                  </div>
+
+                  <div class="bg-white rounded-xl p-6 shadow-sm">
+                    <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                      <i class="fas fa-droplet text-teal-600 mr-3"></i>
+                      左肱骨头局灶性骨髓水肿并小囊变
+                    </h4>
+                    <div class="space-y-3 text-sm">
+                      <div class="bg-blue-50 rounded-lg p-3">
+                        <h5 class="font-medium text-blue-700 mb-1">病因机制</h5>
+                        <p class="text-blue-600">关节囊炎症挛缩→生物力学改变→局部应力增加</p>
+                      </div>
+                      <div class="bg-blue-50 rounded-lg p-3">
+                        <h5 class="font-medium text-blue-700 mb-1">临床症状</h5>
+                        <p class="text-blue-600">负重或受压时疼痛，与&#34;压着会疼&#34;症状相符</p>
+                      </div>
+                      <div class="bg-blue-50 rounded-lg p-3">
+                        <h5 class="font-medium text-blue-700 mb-1">治疗方案</h5>
+                        <p class="text-blue-600">休息、减负荷、NSAIDs、物理治疗（磁疗、超短波）</p>
+                      </div>
+                    </div>
+                    <p class="text-xs text-sage-500 mt-3">
+                      参考文献：<a href="https://m.jkzl.com/doctor/mip/mip_article.html?contentId=9aaf061fa681cffded0cd0d59161fba2" class="citation-link" target="_blank">健康专栏-骨髓水肿</a>
+                    </p>
+                  </div>
+                </div>
+
+                <div class="space-y-6">
+                  <div class="bg-white rounded-xl p-6 shadow-sm">
+                    <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                      <i class="fas fa-muscle text-teal-600 mr-3"></i>
+                      左冈上肌腱轻度变性损伤
+                    </h4>
+                    <div class="space-y-3 text-sm">
+                      <div class="bg-green-50 rounded-lg p-3">
+                        <h5 class="font-medium text-green-700 mb-1">损伤程度</h5>
+                        <p class="text-green-600">肌腱纤维微小撕裂或退变，未达部分或完全撕裂</p>
+                      </div>
+                      <div class="bg-green-50 rounded-lg p-3">
+                        <h5 class="font-medium text-green-700 mb-1">临床表现</h5>
+                        <p class="text-green-600">肩部疼痛、无力，外展和上举动作时明显</p>
+                      </div>
+                      <div class="bg-green-50 rounded-lg p-3">
+                        <h5 class="font-medium text-green-700 mb-1">治疗策略</h5>
+                        <p class="text-green-600">保守治疗：休息、物理治疗、NSAIDs、PRP注射</p>
+                      </div>
+                    </div>
+                    <p class="text-xs text-sage-500 mt-3">
+                      参考文献：<a href="https://www.familydoctor.cn/hlthsci/gang-jijiansunshang-huifu-kexue-jieda-laile-666151.html" class="citation-link" target="_blank">家庭医生-肌腱损伤</a>
+                    </p>
+                  </div>
+
+                  <div class="bg-white rounded-xl p-6 shadow-sm">
+                    <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                      <i class="fas fa-joint text-teal-600 mr-3"></i>
+                      左肩锁关节炎
+                    </h4>
+                    <div class="space-y-3 text-sm">
+                      <div class="bg-purple-50 rounded-lg p-3">
+                        <h5 class="font-medium text-purple-700 mb-1">疼痛特点</h5>
+                        <p class="text-purple-600">肩峰上方疼痛，交叉内收或上举过顶时加重</p>
+                      </div>
+                      <div class="bg-purple-50 rounded-lg p-3">
+                        <h5 class="font-medium text-purple-700 mb-1">体格检查</h5>
+                        <p class="text-purple-600">肩锁关节处明显压痛</p>
+                      </div>
+                      <div class="bg-purple-50 rounded-lg p-3">
+                        <h5 class="font-medium text-purple-700 mb-1">治疗方案</h5>
+                        <p class="text-purple-600">外用NSAIDs有效，局部皮质类固醇注射</p>
+                      </div>
+                    </div>
+                    <p class="text-xs text-sage-500 mt-3">
+                      参考文献：<a href="https://www.nysora.com/zh-CN/%E6%95%99%E8%82%B2%E6%96%B0%E9%97%BB/%E8%82%A9%E9%94%81%E5%85%B3%E8%8A%82%E5%85%B3%E8%8A%82%E7%82%8E%E6%B3%A8%E5%B0%84%E6%A1%88%E4%BE%8B%E7%A0%94%E7%A9%B6/" class="citation-link" target="_blank">NYSORA-肩锁关节炎注射研究</a>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Functional Assessment -->
+            <div id="functional-assessment" class="mb-16">
+              <h3 class="text-2xl font-serif font-bold text-sage-800 mb-8">功能受限评估</h3>
+
+              <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                  <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                    <i class="fas fa-bed text-red-500 mr-3"></i>
+                    疼痛评估
+                  </h4>
+                  <div class="space-y-4">
+                    <div class="bg-red-50 rounded-lg p-4">
+                      <h5 class="font-medium text-red-800 mb-2">夜间痛</h5>
+                      <p class="text-sm text-red-700">典型特征，夜间血流减慢、炎症介质积聚、神经敏化</p>
+                    </div>
+                    <div class="bg-red-50 rounded-lg p-4">
+                      <h5 class="font-medium text-red-800 mb-2">压痛</h5>
+                      <p class="text-sm text-red-700">多痛点：肩锁关节、骨髓水肿区、冈上肌腱</p>
+                    </div>
+                    <div class="bg-gray-100 rounded-lg p-4">
+                      <h5 class="font-medium text-gray-800 mb-2">评估方法</h5>
+                      <p class="text-sm text-gray-700">VAS评分（0-10分），记录性质、部位、持续时间</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                  <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                    <i class="fas fa-arrows-alt text-blue-500 mr-3"></i>
+                    活动度评估
+                  </h4>
+                  <div class="space-y-4">
+                    <div class="bg-blue-50 rounded-lg p-4">
+                      <h5 class="font-medium text-blue-800 mb-2">受限方向</h5>
+                      <p class="text-sm text-blue-700">前屈上举、后伸、外旋（最早出现且最严重）</p>
+                    </div>
+                    <div class="bg-blue-50 rounded-lg p-4">
+                      <h5 class="font-medium text-blue-800 mb-2">评估方法</h5>
+                      <p class="text-sm text-blue-700">量角器测量PROM和AROM，与健侧对比</p>
+                    </div>
+                    <div class="bg-gray-100 rounded-lg p-4">
+                      <h5 class="font-medium text-gray-800 mb-2">评估平面</h5>
+                      <p class="text-sm text-gray-700">前屈、后伸、外展、内旋、外旋</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                  <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                    <i class="fas fa-tools text-green-500 mr-3"></i>
+                    日常生活能力评估
+                  </h4>
+                  <div class="space-y-4">
+                    <div class="bg-green-50 rounded-lg p-4">
+                      <h5 class="font-medium text-green-800 mb-2">受限活动</h5>
+                      <p class="text-sm text-green-700">梳头、左侧卧睡觉、系围裙、后口袋取物</p>
+                    </div>
+                    <div class="bg-green-50 rounded-lg p-4">
+                      <h5 class="font-medium text-green-800 mb-2">评估工具</h5>
+                      <p class="text-sm text-green-700">Constant-Murley评分，ASES评分</p>
+                    </div>
+                    <div class="bg-gray-100 rounded-lg p-4">
+                      <h5 class="font-medium text-gray-800 mb-2">评分内容</h5>
+                      <p class="text-sm text-gray-700">疼痛15分+日常活动20分+活动度40分+力量25分</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Treatment Strategy -->
+      <section id="treatment-strategy" class="py-16 bg-white">
+        <div class="container mx-auto px-8">
+          <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+              <h2 class="text-3xl font-serif font-bold text-sage-800 mb-4">多学科综合治疗策略</h2>
+              <p class="text-lg text-sage-600">整合多学科专业知识，制定全面个体化的阶梯式治疗方案</p>
+            </div>
+
+            <!-- Treatment Goals -->
+            <div id="treatment-goals" class="mb-16">
+              <h3 class="text-2xl font-serif font-bold text-sage-800 mb-8">治疗目标与原则</h3>
+
+              <div class="grid lg:grid-cols-2 gap-8">
+                <div class="space-y-6">
+                  <div class="bg-gradient-to-br from-teal-50 to-sage-50 rounded-xl p-6">
+                    <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                      <i class="fas fa-heart text-red-500 mr-3"></i>
+                      缓解疼痛与炎症
+                    </h4>
+                    <div class="space-y-3 text-sm">
+                      <div class="flex items-start space-x-2">
+                        <div class="w-2 h-2 bg-red-400 rounded-full mt-2"></div>
+                        <p class="text-sage-700">多源性疼痛：炎性、机械性、牵涉痛、深部钝痛</p>
+                      </div>
+                      <div class="flex items-start space-x-2">
+                        <div class="w-2 h-2 bg-orange-400 rounded-full mt-2"></div>
+                        <p class="text-sage-700">综合治疗：NSAIDs、物理因子、介入治疗</p>
+                      </div>
+                      <div class="flex items-start space-x-2">
+                        <div class="w-2 h-2 bg-yellow-400 rounded-full mt-2"></div>
+                        <p class="text-sage-700">精准干预：超声引导注射、肩胛上神经脉冲射频</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl p-6">
+                    <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                      <i class="fas fa-arrows-alt text-blue-500 mr-3"></i>
+                      恢复关节活动度
+                    </h4>
+                    <div class="space-y-3 text-sm">
+                      <div class="flex items-start space-x-2">
+                        <div class="w-2 h-2 bg-blue-400 rounded-full mt-2"></div>
+                        <p class="text-sage-700">康复锻炼为主：被动活动度→主动辅助→关节松动</p>
+                      </div>
+                      <div class="flex items-start space-x-2">
+                        <div class="w-2 h-2 bg-indigo-400 rounded-full mt-2"></div>
+                        <p class="text-sage-700">手法治疗：麻醉下手法松解术（MUA）</p>
+                      </div>
+                      <div class="flex items-start space-x-2">
+                        <div class="w-2 h-2 bg-purple-400 rounded-full mt-2"></div>
+                        <p class="text-sage-700">物理治疗：超声波、冲击波松解粘连</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="space-y-6">
+                  <div class="bg-gradient-to-br from-green-50 to-emerald-50 rounded-xl p-6">
+                    <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                      <i class="fas fa-dumbbell text-green-500 mr-3"></i>
+                      增强肌肉力量与功能
+                    </h4>
+                    <div class="space-y-3 text-sm">
+                      <div class="flex items-start space-x-2">
+                        <div class="w-2 h-2 bg-green-400 rounded-full mt-2"></div>
+                        <p class="text-sage-700">渐进性训练：等长收缩→抗阻训练</p>
+                      </div>
+                      <div class="flex items-start space-x-2">
+                        <div class="w-2 h-2 bg-emerald-400 rounded-full mt-2"></div>
+                        <p class="text-sage-700">重点肌群：肩袖肌群、三角肌、肩胛稳定肌</p>
+                      </div>
+                      <div class="flex items-start space-x-2">
+                        <div class="w-2 h-2 bg-teal-400 rounded-full mt-2"></div>
+                        <p class="text-sage-700">本体感觉训练：重建神经肌肉控制</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="bg-gradient-to-br from-purple-50 to-pink-50 rounded-xl p-6">
+                    <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                      <i class="fas fa-smile text-purple-500 mr-3"></i>
+                      改善生活质量
+                    </h4>
+                    <div class="space-y-3 text-sm">
+                      <div class="flex items-start space-x-2">
+                        <div class="w-2 h-2 bg-purple-400 rounded-full mt-2"></div>
+                        <p class="text-sage-700">生理改善：有效疼痛管理、功能恢复</p>
+                      </div>
+                      <div class="flex items-start space-x-2">
+                        <div class="w-2 h-2 bg-pink-400 rounded-full mt-2"></div>
+                        <p class="text-sage-700">心理支持：健康教育、消除恐惧焦虑</p>
+                      </div>
+                      <div class="flex items-start space-x-2">
+                        <div class="w-2 h-2 bg-rose-400 rounded-full mt-2"></div>
+                        <p class="text-sage-700">社会参与：鼓励患者积极参与康复计划</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Medication -->
+            <div id="medication" class="mb-16">
+              <h3 class="text-2xl font-serif font-bold text-sage-800 mb-8">药物治疗</h3>
+
+              <div class="grid lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                  <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                    <i class="fas fa-pills text-blue-500 mr-3"></i>
+                    口服NSAIDs
+                  </h4>
+                  <div class="space-y-3 text-sm">
+                    <div class="bg-blue-50 rounded-lg p-3">
+                      <h5 class="font-medium text-blue-700 mb-1">作用机制</h5>
+                      <p class="text-blue-600">抑制COX，减少前列腺素合成</p>
+                    </div>
+                    <div class="bg-blue-50 rounded-lg p-3">
+                      <h5 class="font-medium text-blue-700 mb-1">适用情况</h5>
+                      <p class="text-blue-600">中重度疼痛，多源性炎症</p>
+                    </div>
+                    <div class="bg-red-50 rounded-lg p-3">
+                      <h5 class="font-medium text-red-700 mb-1">注意事项</h5>
+                      <p class="text-red-600">胃肠道、心血管副作用，选择性COX-2抑制剂更安全</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                  <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                    <i class="fas fa-hand-paper text-green-500 mr-3"></i>
+                    外用NSAIDs
+                  </h4>
+                  <div class="space-y-3 text-sm">
+                    <div class="bg-green-50 rounded-lg p-3">
+                      <h5 class="font-medium text-green-700 mb-1">优势特点</h5>
+                      <p class="text-green-600">局部高浓度，全身吸收少，副作用小</p>
+                    </div>
+                    <div class="bg-green-50 rounded-lg p-3">
+                      <h5 class="font-medium text-green-700 mb-1">适用人群</h5>
+                      <p class="text-green-600">局部疼痛明显，口服药不耐受或禁忌</p>
+                    </div>
+                    <div class="bg-green-50 rounded-lg p-3">
+                      <h5 class="font-medium text-green-700 mb-1">使用方法</h5>
+                      <p class="text-green-600">涂抹于压痛点，每日数次，配合轻柔按摩</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                  <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                    <i class="fas fa-syringe text-purple-500 mr-3"></i>
+                    关节腔内注射
+                  </h4>
+                  <div class="space-y-3 text-sm">
+                    <div class="bg-purple-50 rounded-lg p-3">
+                      <h5 class="font-medium text-purple-700 mb-1">皮质类固醇</h5>
+                      <p class="text-purple-600">快速抗炎，短期缓解疼痛最有效</p>
+                    </div>
+                    <div class="bg-purple-50 rounded-lg p-3">
+                      <h5 class="font-medium text-purple-700 mb-1">透明质酸</h5>
+                      <p class="text-purple-600">润滑关节，营养软骨，延缓退变</p>
+                    </div>
+                    <div class="bg-purple-50 rounded-lg p-3">
+                      <h5 class="font-medium text-purple-700 mb-1">PRP</h5>
+                      <p class="text-purple-600">生长因子促进肌腱损伤修复，生物治疗</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-8 bg-sage-50 rounded-xl p-6">
+                <h4 class="text-lg font-semibold text-sage-800 mb-4">注射治疗详细方案</h4>
+                <div class="grid md:grid-cols-3 gap-4">
+                  <div class="bg-white rounded-lg p-4">
+                    <h5 class="font-medium text-sage-700 mb-2">肩锁关节注射</h5>
+                    <p class="text-sm text-sage-600 mb-2">曲安奈德+利多卡因</p>
+                    <p class="text-xs text-sage-500">超声引导下精准注射，1个月缓解率100%</p>
+                  </div>
+                  <div class="bg-white rounded-lg p-4">
+                    <h5 class="font-medium text-sage-700 mb-2">盂肱关节注射</h5>
+                    <p class="text-sm text-sage-600 mb-2">长效皮质类固醇</p>
+                    <p class="text-xs text-sage-500">冻结肩急性期最有效，每年不超过3-4次</p>
+                  </div>
+                  <div class="bg-white rounded-lg p-4">
+                    <h5 class="font-medium text-sage-700 mb-2">PRP注射</h5>
+                    <p class="text-sm text-sage-600 mb-2">自体血离心制备</p>
+                    <p class="text-xs text-sage-500">促进肌腱修复，安全微创，无免疫排斥</p>
+                  </div>
+                </div>
+                <p class="text-xs text-sage-500 mt-4">
+                  参考文献：<a href="https://www.nysora.com/zh-CN/%E6%95%99%E8%82%B2%E6%96%B0%E9%97%BB/%E8%82%A9%E9%94%81%E5%85%B3%E8%8A%82%E5%85%B3%E8%8A%82%E7%82%8E%E6%B3%A8%E5%B0%84%E6%A1%88%E4%BE%8B%E7%A0%94%E7%A9%B6/" class="citation-link" target="_blank">NYSORA-肩锁关节炎注射研究</a>
+                </p>
+              </div>
+            </div>
+
+            <!-- Physical Therapy -->
+            <div id="physical-therapy" class="mb-16">
+              <h3 class="text-2xl font-serif font-bold text-sage-800 mb-8">物理因子治疗</h3>
+
+              <div class="grid lg:grid-cols-2 gap-8">
+                <div class="space-y-6">
+                  <div class="bg-white rounded-xl p-6 shadow-sm">
+                    <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                      <i class="fas fa-lightbulb text-yellow-500 mr-3"></i>
+                      低强度激光治疗
+                    </h4>
+                    <div class="space-y-3 text-sm">
+                      <div class="bg-yellow-50 rounded-lg p-3">
+                        <h5 class="font-medium text-yellow-700 mb-1">作用机制</h5>
+                        <p class="text-yellow-600">光生物调节，改善线粒体功能，调节炎症</p>
+                      </div>
+                      <div class="bg-yellow-50 rounded-lg p-3">
+                        <h5 class="font-medium text-yellow-700 mb-1">适用症状</h5>
+                        <p class="text-yellow-600">肩前、肩外侧压痛点，冈上肌腱区域</p>
+                      </div>
+                      <div class="bg-yellow-50 rounded-lg p-3">
+                        <h5 class="font-medium text-yellow-700 mb-1">治疗参数</h5>
+                        <p class="text-yellow-600">每周2-3次，每次数分钟，连续数周</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="bg-white rounded-xl p-6 shadow-sm">
+                    <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                      <i class="fas fa-wave-square text-blue-500 mr-3"></i>
+                      体外冲击波治疗
+                    </h4>
+                    <div class="space-y-3 text-sm">
+                      <div class="bg-blue-50 rounded-lg p-3">
+                        <h5 class="font-medium text-blue-700 mb-1">治疗机制</h5>
+                        <p class="text-blue-600">机械应力效应，促进血循，刺激修复</p>
+                      </div>
+                      <div class="bg-blue-50 rounded-lg p-3">
+                        <h5 class="font-medium text-blue-700 mb-1">适应证</h5>
+                        <p class="text-blue-600">骨髓水肿（发散式），钙化性肌腱病（聚焦式）</p>
+                      </div>
+                      <div class="bg-blue-50 rounded-lg p-3">
+                        <h5 class="font-medium text-blue-700 mb-1">治疗参数</h5>
+                        <p class="text-blue-600">每周1-2次，3-5次一疗程，可能有轻微疼痛</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="space-y-6">
+                  <div class="bg-white rounded-xl p-6 shadow-sm">
+                    <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                      <i class="fas fa-sound text-green-500 mr-3"></i>
+                      超声波治疗
+                    </h4>
+                    <div class="space-y-3 text-sm">
+                      <div class="bg-red-50 rounded-lg p-3">
+                        <h5 class="font-medium text-red-700 mb-1">当前证据</h5>
+                        <p class="text-red-600">2025年指南不推荐用于肩袖肌腱病</p>
+                      </div>
+                      <div class="bg-yellow-50 rounded-lg p-3">
+                        <h5 class="font-medium text-yellow-700 mb-1">临床应用</h5>
+                        <p class="text-yellow-600">仍作为辅助手段，可能对部分患者有效</p>
+                      </div>
+                      <div class="bg-yellow-50 rounded-lg p-3">
+                        <h5 class="font-medium text-yellow-700 mb-1">注意事项</h5>
+                        <p class="text-yellow-600">选择适当频率强度，避免骨骼突起处</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="bg-white rounded-xl p-6 shadow-sm">
+                    <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                      <i class="fas fa-temperature-low text-cyan-500 mr-3"></i>
+                      热疗与冷疗
+                    </h4>
+                    <div class="space-y-3 text-sm">
+                      <div class="bg-cyan-50 rounded-lg p-3">
+                        <h5 class="font-medium text-cyan-700 mb-1">冷疗（急性期）</h5>
+                        <p class="text-cyan-600">血管收缩，减轻水肿炎症，提高痛阈</p>
+                      </div>
+                      <div class="bg-orange-50 rounded-lg p-3">
+                        <h5 class="font-medium text-orange-700 mb-1">热疗（慢性期）</h5>
+                        <p class="text-orange-600">血管扩张，促进修复，放松肌肉，增加延展性</p>
+                      </div>
+                      <div class="bg-cyan-50 rounded-lg p-3">
+                        <h5 class="font-medium text-cyan-700 mb-1">石蜡疗法</h5>
+                        <p class="text-cyan-600">联合康复治疗显著改善活动度和功能</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-8 bg-sage-50 rounded-xl p-6">
+                <h4 class="text-lg font-semibold text-sage-800 mb-4">物理治疗选择指南</h4>
+                <div class="grid md:grid-cols-4 gap-4">
+                  <div class="text-center">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                      <i class="fas fa-lightbulb text-yellow-600 text-xl"></i>
+                    </div>
+                    <h5 class="font-medium text-sage-700 text-sm">激光治疗</h5>
+                    <p class="text-xs text-sage-600">证据等级C级，可能有益</p>
+                  </div>
+                  <div class="text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                      <i class="fas fa-wave-square text-blue-600 text-xl"></i>
+                    </div>
+                    <h5 class="font-medium text-sage-700 text-sm">冲击波</h5>
+                    <p class="text-xs text-sage-600">钙化性肌腱病有效</p>
+                  </div>
+                  <div class="text-center">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                      <i class="fas fa-sound text-red-600 text-xl"></i>
+                    </div>
+                    <h5 class="font-medium text-sage-700 text-sm">超声波</h5>
+                    <p class="text-xs text-sage-600">不推荐使用</p>
+                  </div>
+                  <div class="text-center">
+                    <div class="w-16 h-16 bg-cyan-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                      <i class="fas fa-temperature-low text-cyan-600 text-xl"></i>
+                    </div>
+                    <h5 class="font-medium text-sage-700 text-sm">热疗冷疗</h5>
+                    <p class="text-xs text-sage-600">简单有效辅助方法</p>
+                  </div>
+                </div>
+                <p class="text-xs text-sage-500 mt-4">
+                  参考文献：<a href="https://www.physiotutors.com/zh/rotator-cuff-tendinopathy-the-new-2025-clinical-practice-guideline/" class="citation-link" target="_blank">PhysioTutors-2025临床实践指南</a>
+                </p>
+              </div>
+            </div>
+
+            <!-- Interventional and Surgical -->
+            <div id="interventional" class="mb-16">
+              <h3 class="text-2xl font-serif font-bold text-sage-800 mb-8">介入与手术治疗</h3>
+
+              <div class="grid lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                  <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                    <i class="fas fa-bolt text-yellow-500 mr-3"></i>
+                    神经阻滞
+                  </h4>
+                  <div class="space-y-3 text-sm">
+                    <div class="bg-yellow-50 rounded-lg p-3">
+                      <h5 class="font-medium text-yellow-700 mb-1">靶点</h5>
+                      <p class="text-yellow-600">肩胛上神经（支配肩关节感觉）</p>
+                    </div>
+                    <div class="bg-yellow-50 rounded-lg p-3">
+                      <h5 class="font-medium text-yellow-700 mb-1">方法</h5>
+                      <p class="text-yellow-600">超声引导下脉冲射频术</p>
+                    </div>
+                    <div class="bg-green-50 rounded-lg p-3">
+                      <h5 class="font-medium text-green-700 mb-1">优势</h5>
+                      <p class="text-green-600">安全可逆，调节神经功能，无永久性破坏</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                  <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                    <i class="fas fa-hand-paper text-blue-500 mr-3"></i>
+                    麻醉下手法松解
+                  </h4>
+                  <div class="space-y-3 text-sm">
+                    <div class="bg-blue-50 rounded-lg p-3">
+                      <h5 class="font-medium text-blue-700 mb-1">适应证</h5>
+                      <p class="text-blue-600">原发性冻结肩保守治疗6个月无效</p>
+                    </div>
+                    <div class="bg-blue-50 rounded-lg p-3">
+                      <h5 class="font-medium text-blue-700 mb-1">操作</h5>
+                      <p class="text-blue-600">麻醉下强力被动活动，机械性撕裂挛缩</p>
+                    </div>
+                    <div class="bg-red-50 rounded-lg p-3">
+                      <h5 class="font-medium text-red-700 mb-1">风险</h5>
+                      <p class="text-red-600">骨折、脱位、肩袖撕裂、神经损伤</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                  <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                    <i class="fas fa-video text-green-500 mr-3"></i>
+                    关节镜下松解
+                  </h4>
+                  <div class="space-y-3 text-sm">
+                    <div class="bg-green-50 rounded-lg p-3">
+                      <h5 class="font-medium text-green-700 mb-1">优势</h5>
+                      <p class="text-green-600">微创，视野清晰，操作精准，并发症少</p>
+                    </div>
+                    <div class="bg-green-50 rounded-lg p-3">
+                      <h5 class="font-medium text-green-700 mb-1">操作</h5>
+                      <p class="text-green-600">直视下松解挛缩关节囊，切除炎性滑膜</p>
+                    </div>
+                    <div class="bg-green-50 rounded-lg p-3">
+                      <h5 class="font-medium text-green-700 mb-1">地位</h5>
+                      <p class="text-green-600">顽固性冻结肩金标准，术后恢复快</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-8 bg-sage-50 rounded-xl p-6">
+                <h4 class="text-lg font-semibold text-sage-800 mb-4">介入治疗时机与选择</h4>
+                <div class="bg-white rounded-lg p-4">
+                  <div class="text-center mb-4">
+                    <p class="text-sm text-sage-700">保守治疗3-6个月无效，功能严重影响生活质量时考虑</p>
+                  </div>
+                  <div class="grid md:grid-cols-3 gap-4">
+                    <div class="text-center">
+                      <div class="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                        <span class="text-yellow-600 font-bold text-sm">1</span>
+                      </div>
+                      <h5 class="font-medium text-sage-700 text-sm">神经阻滞</h5>
+                      <p class="text-xs text-sage-600">过渡性治疗，创造无痛康复条件</p>
+                    </div>
+                    <div class="text-center">
+                      <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                        <span class="text-blue-600 font-bold text-sm">2</span>
+                      </div>
+                      <h5 class="font-medium text-sage-700 text-sm">手法松解</h5>
+                      <p class="text-xs text-sage-600">机械性松解，需经验丰富医生</p>
+                    </div>
+                    <div class="text-center">
+                      <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                        <span class="text-green-600 font-bold text-sm">3</span>
+                      </div>
+                      <h5 class="font-medium text-sage-700 text-sm">关节镜手术</h5>
+                      <p class="text-xs text-sage-600">金标准，首选方案，精准安全</p>
+                    </div>
+                  </div>
+                </div>
+                <p class="text-xs text-sage-500 mt-4">
+                  参考文献：<a href="https://www.dys120.com/html/2025/focus_1016/2834.html" class="citation-link" target="_blank">大医声-复杂肩关节疾病联合治疗</a>
+                </p>
+              </div>
+            </div>
+
+            <!-- Traditional Chinese Medicine -->
+            <div id="tcm" class="mb-16">
+              <h3 class="text-2xl font-serif font-bold text-sage-800 mb-8">中医治疗</h3>
+
+              <div class="grid lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                  <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                    <i class="fas fa-acupuncture text-red-500 mr-3"></i>
+                    针灸与温针灸
+                  </h4>
+                  <div class="space-y-3 text-sm">
+                    <div class="bg-red-50 rounded-lg p-3">
+                      <h5 class="font-medium text-red-700 mb-1">作用机制</h5>
+                      <p class="text-red-600">促进内源性阿片肽释放，调节炎症因子</p>
+                    </div>
+                    <div class="bg-red-50 rounded-lg p-3">
+                      <h5 class="font-medium text-red-700 mb-1">常用穴位</h5>
+                      <p class="text-red-600">肩髃、肩髎、肩贞、臂臑、曲池、阿是穴</p>
+                    </div>
+                    <div class="bg-red-50 rounded-lg p-3">
+                      <h5 class="font-medium text-red-700 mb-1">温针灸</h5>
+                      <p class="text-red-600">针刺+艾灸，温经散寒，活血通络</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                  <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                    <i class="fas fa-hands text-blue-500 mr-3"></i>
+                    推拿与手法治疗
+                  </h4>
+                  <div class="space-y-3 text-sm">
+                    <div class="bg-blue-50 rounded-lg p-3">
+                      <h5 class="font-medium text-blue-700 mb-1">治疗原则</h5>
+                      <p class="text-blue-600">舒筋活络，理筋整复，松解粘连</p>
+                    </div>
+                    <div class="bg-blue-50 rounded-lg p-3">
+                      <h5 class="font-medium text-blue-700 mb-1">常用手法</h5>
+                      <p class="text-blue-600">滚法、揉法、拿法、点按法、摇法</p>
+                    </div>
+                    <div class="bg-blue-50 rounded-lg p-3">
+                      <h5 class="font-medium text-blue-700 mb-1">分期应用</h5>
+                      <p class="text-blue-600">急性期轻柔，僵硬期逐渐增加力度</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                  <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                    <i class="fas fa-cut text-green-500 mr-3"></i>
+                    针刀治疗
+                  </h4>
+                  <div class="space-y-3 text-sm">
+                    <div class="bg-green-50 rounded-lg p-3">
+                      <h5 class="font-medium text-green-700 mb-1">治疗原理</h5>
+                      <p class="text-green-600">闭合性松解术，切割剥离粘连组织</p>
+                    </div>
+                    <div class="bg-green-50 rounded-lg p-3">
+                      <h5 class="font-medium text-green-700 mb-1">适应证</h5>
+                      <p class="text-green-600">明显压痛点和软组织粘连</p>
+                    </div>
+                    <div class="bg-green-50 rounded-lg p-3">
+                      <h5 class="font-medium text-green-700 mb-1">特点</h5>
+                      <p class="text-green-600">创伤小，恢复快，疗效显著</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-8 bg-sage-50 rounded-xl p-6">
+                <h4 class="text-lg font-semibold text-sage-800 mb-4">中医治疗在综合方案中的定位</h4>
+                <div class="bg-white rounded-lg p-4">
+                  <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                      <h5 class="font-medium text-sage-700 mb-3">治疗优势</h5>
+                      <ul class="space-y-1 text-sm text-sage-600">
+                        <li class="flex items-start space-x-2">
+                          <div class="w-2 h-2 bg-teal-400 rounded-full mt-2"></div>
+                          <span>简、便、验、廉的特点</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                          <div class="w-2 h-2 bg-teal-400 rounded-full mt-2"></div>
+                          <span>与现代医学治疗协同增效</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                          <div class="w-2 h-2 bg-teal-400 rounded-full mt-2"></div>
+                          <span>个体化辨证施治</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h5 class="font-medium text-sage-700 mb-3">应用领域</h5>
+                      <ul class="space-y-1 text-sm text-sage-600">
+                        <li class="flex items-start space-x-2">
+                          <div class="w-2 h-2 bg-teal-400 rounded-full mt-2"></div>
+                          <span>疼痛管理的重要补充</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                          <div class="w-2 h-2 bg-teal-400 rounded-full mt-2"></div>
+                          <span>关节活动度恢复的辅助</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                          <div class="w-2 h-2 bg-teal-400 rounded-full mt-2"></div>
+                          <span>整体功能调理</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <p class="text-xs text-sage-500 mt-4">
+                  参考文献：<a href="https://m.jkzl.com/doctor/mip/mip_article.html?contentId=d8b8e08c279cc63b74dca0695407f274" class="citation-link" target="_blank">健康专栏-针刀治疗肩周炎</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Rehabilitation -->
+      <section id="rehabilitation" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-8">
+          <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+              <h2 class="text-3xl font-serif font-bold text-sage-800 mb-4">规范化康复锻炼方案</h2>
+              <p class="text-lg text-sage-600">康复锻炼是冻结肩治疗的核心，直接关系到最终功能恢复</p>
+            </div>
+
+            <!-- Rehabilitation Principles -->
+            <div id="rehab-principles" class="mb-16">
+              <h3 class="text-2xl font-serif font-bold text-sage-800 mb-8">康复锻炼总原则</h3>
+
+              <div class="grid lg:grid-cols-2 gap-8">
+                <div class="space-y-6">
+                  <div class="bg-white rounded-xl p-6 shadow-sm">
+                    <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                      <i class="fas fa-user text-blue-500 mr-3"></i>
+                      个体化原则
+                    </h4>
+                    <div class="space-y-3 text-sm">
+                      <div class="bg-blue-50 rounded-lg p-3">
+                        <h5 class="font-medium text-blue-700 mb-1">评估内容</h5>
+                        <p class="text-blue-600">疼痛程度、活动度受限方向、肌力、ADL</p>
+                      </div>
+                      <div class="bg-blue-50 rounded-lg p-3">
+                        <h5 class="font-medium text-blue-700 mb-1">个性化调整</h5>
+                        <p class="text-blue-600">强度、频率、动作选择根据反馈动态调整</p>
+                      </div>
+                      <div class="bg-blue-50 rounded-lg p-3">
+                        <h5 class="font-medium text-blue-700 mb-1">目标导向</h5>
+                        <p class="text-blue-600">以患者具体需求和功能目标为中心</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="bg-white rounded-xl p-6 shadow-sm">
+                    <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                      <i class="fas fa-chart-line text-green-500 mr-3"></i>
+                      循序渐进原则
+                    </h4>
+                    <div class="space-y-3 text-sm">
+                      <div class="bg-green-50 rounded-lg p-3">
+                        <h5 class="font-medium text-green-700 mb-1">强度递进</h5>
+                        <p class="text-green-600">由小到大、由轻到重、由简到繁</p>
+                      </div>
+                      <div class="bg-green-50 rounded-lg p-3">
+                        <h5 class="font-medium text-green-700 mb-1">进度控制</h5>
+                        <p class="text-green-600">初期无痛或微痛范围，逐渐增加力度负荷</p>
+                      </div>
+                      <div class="bg-green-50 rounded-lg p-3">
+                        <h5 class="font-medium text-green-700 mb-1">安全边界</h5>
+                        <p class="text-green-600">避免剧烈持续加重的疼痛</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="space-y-6">
+                  <div class="bg-white rounded-xl p-6 shadow-sm">
+                    <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                      <i class="fas fa-shield-alt text-orange-500 mr-3"></i>
+                      无痛或微痛原则
+                    </h4>
+                    <div class="space-y-3 text-sm">
+                      <div class="bg-orange-50 rounded-lg p-3">
+                        <h5 class="font-medium text-orange-700 mb-1">疼痛信号</h5>
+                        <p class="text-orange-600">身体警告信号，尖锐剧烈疼痛应立即停止</p>
+                      </div>
+                      <div class="bg-orange-50 rounded-lg p-3">
+                        <h5 class="font-medium text-orange-700 mb-1">正常反应</h5>
+                        <p class="text-orange-600">轻微不适或牵拉感属于正常范围</p>
+                      </div>
+                      <div class="bg-orange-50 rounded-lg p-3">
+                        <h5 class="font-medium text-orange-700 mb-1">耐受范围</h5>
+                        <p class="text-orange-600">可耐受范围内牵伸和力量训练</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="bg-white rounded-xl p-6 shadow-sm">
+                    <h4 class="text-lg font-semibold text-sage-800 mb-4 flex items-center">
+                      <i class="fas fa-clock text-purple-500 mr-3"></i>
+                      持之以恒原则
+                    </h4>
+                    <div class="space-y-3 text-sm">
+                      <div class="bg-purple-50 rounded-lg p-3">
+                        <h5 class="font-medium text-purple-700 mb-1">时间要求</h5>
+                        <p class="text-purple-600">冰冻三尺非一日之寒，解冻需要时间耐心</p>
+                      </div>
+                      <div class="bg-purple-50 rounded-lg p-3">
+                        <h5 class="font-medium text-purple-700 mb-1">日常融入</h5>
+                        <p class="text-purple-600">将康复锻炼融入日常生活，每日坚持</p>
+                      </div>
+                      <div class="bg-purple-50 rounded-lg p-3">
+                        <h5 class="font-medium text-purple-700 mb-1">信心建设</h5>
+                        <p class="text-purple-600">树立信心，逐步改善关节灵活性和功能</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Staged Plan -->
+            <div id="staged-plan" class="mb-16">
+              <h3 class="text-2xl font-serif font-bold text-sage-800 mb-8">分阶段康复锻炼计划</h3>
+
+              <div class="bg-white rounded-xl p-6 shadow-sm mb-8">
+                <div class="overflow-x-auto">
+                  <table class="w-full border-collapse">
+                    <thead>
+                      <tr class="bg-sage-100">
+                        <th class="border border-sage-200 px-4 py-3 text-left font-semibold text-sage-800">阶段</th>
+                        <th class="border border-sage-200 px-4 py-3 text-left font-semibold text-sage-800">名称</th>
+                        <th class="border border-sage-200 px-4 py-3 text-left font-semibold text-sage-800">持续时间</th>
+                        <th class="border border-sage-200 px-4 py-3 text-left font-semibold text-sage-800">主要目标</th>
+                        <th class="border border-sage-200 px-4 py-3 text-left font-semibold text-sage-800">训练重点</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr class="bg-red-50">
+                        <td class="border border-sage-200 px-4 py-3 font-medium text-red-800">第一阶段</td>
+                        <td class="border border-sage-200 px-4 py-3 text-sage-700">疼痛期（急性期）</td>
+                        <td class="border border-sage-200 px-4 py-3 text-sage-600">2-9个月</td>
+                        <td class="border border-sage-200 px-4 py-3 text-sage-700">减轻疼痛，防止粘连加重，维持关节现有活动度</td>
+                        <td class="border border-sage-200 px-4 py-3 text-sage-700">被动活动度训练，轻柔的主动辅助活动度训练</td>
+                      </tr>
+                      <tr class="bg-orange-50">
+                        <td class="border border-sage-200 px-4 py-3 font-medium text-orange-800">第二阶段</td>
+                        <td class="border border-sage-200 px-4 py-3 text-sage-700">僵硬期（冻结期）</td>
+                        <td class="border border-sage-200 px-4 py-3 text-sage-600">4-12个月</td>
+                        <td class="border border-sage-200 px-4 py-3 text-sage-700">恢复关节活动度，松解粘连</td>
+                        <td class="border border-sage-200 px-4 py-3 text-sage-700">关节松动术，持续牵伸，主动辅助活动度训练</td>
+                      </tr>
+                      <tr class="bg-green-50">
+                        <td class="border border-sage-200 px-4 py-3 font-medium text-green-800">第三阶段</td>
+                        <td class="border border-sage-200 px-4 py-3 text-sage-700">缓解期（解冻期）</td>
+                        <td class="border border-sage-200 px-4 py-3 text-sage-600">5-24个月</td>
+                        <td class="border border-sage-200 px-4 py-3 text-sage-700">增强肌力，恢复肩关节的稳定性和功能性</td>
+                        <td class="border border-sage-200 px-4 py-3 text-sage-700">渐进性抗阻训练，本体感觉训练，功能性训练</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div class="grid lg:grid-cols-3 gap-6">
+                <!-- Phase 1 -->
+                <div class="bg-red-50 rounded-xl p-6">
+                  <h4 class="text-lg font-semibold text-red-800 mb-4 flex items-center">
+                    <i class="fas fa-fire text-red-500 mr-3"></i>
+                    第一阶段：疼痛期（急性期）
+                  </h4>
+                  <div class="space-y-4">
+                    <div class="bg-white rounded-lg p-4">
+                      <h5 class="font-medium text-red-700 mb-2">目标</h5>
+                      <p class="text-sm text-red-600">控制炎症，缓解疼痛，避免关节制动</p>
+                    </div>
+                    <div class="bg-white rounded-lg p-4">
+                      <h5 class="font-medium text-red-700 mb-2">训练内容</h5>
+                      <ul class="space-y-1 text-sm text-red-600">
+                        <li>• 钟摆运动（Codman练习）</li>
+                        <li>• 被动活动度训练</li>
+                        <li>• 主动辅助活动度训练</li>
+                      </ul>
+                    </div>
+                    <div class="bg-white rounded-lg p-4">
+                      <h5 class="font-medium text-red-700 mb-2">注意事项</h5>
+                      <p class="text-sm text-red-600">不引起或加重疼痛为前提</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Phase 2 -->
+                <div class="bg-orange-50 rounded-xl p-6">
+                  <h4 class="text-lg font-semibold text-orange-800 mb-4 flex items-center">
+                    <i class="fas fa-snowflake text-orange-500 mr-3"></i>
+                    第二阶段：僵硬期（冻结期）
+                  </h4>
+                  <div class="space-y-4">
+                    <div class="bg-white rounded-lg p-4">
+                      <h5 class="font-medium text-orange-700 mb-2">目标</h5>
+                      <p class="text-sm text-orange-600">恢复关节活动度，机械性撕裂粘连</p>
+                    </div>
+                    <div class="bg-white rounded-lg p-4">
+                      <h5 class="font-medium text-orange-700 mb-2">训练内容</h5>
+                      <ul class="space-y-1 text-sm text-orange-600">
+                        <li>• 关节松动术（专业治疗师）</li>
+                        <li>• 持续牵伸（爬墙、毛巾操）</li>
+                        <li>• 主动辅助活动度训练</li>
+                      </ul>
+                    </div>
+                    <div class="bg-white rounded-lg p-4">
+                      <h5 class="font-medium text-orange-700 mb-2">牵伸方法</h5>
+                      <p class="text-sm text-orange-600">轻柔、持续、缓慢的牵拉</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Phase 3 -->
+                <div class="bg-green-50 rounded-xl p-6">
+                  <h4 class="text-lg font-semibold text-green-800 mb-4 flex items-center">
+                    <i class="fas fa-dumbbell text-green-500 mr-3"></i>
+                    第三阶段：缓解期（解冻期）
+                  </h4>
+                  <div class="space-y-4">
+                    <div class="bg-white rounded-lg p-4">
+                      <h5 class="font-medium text-green-700 mb-2">目标</h5>
+                      <p class="text-sm text-green-600">增强肌力，改善本体感觉，恢复功能</p>
+                    </div>
+                    <div class="bg-white rounded-lg p-4">
+                      <h5 class="font-medium text-green-700 mb-2">训练内容</h5>
+                      <ul class="space-y-1 text-sm text-green-600">
+                        <li>• 抗阻训练（弹力带、哑铃）</li>
+                        <li>• 本体感觉训练（不稳定平面）</li>
+                        <li>• 功能性训练（日常动作模拟）</li>
+                      </ul>
+                    </div>
+                    <div class="bg-white rounded-lg p-4">
+                      <h5 class="font-medium text-green-700 mb-2">重点肌群</h5>
+                      <p class="text-sm text-green-600">肩袖肌群、三角肌、肩胛稳定肌</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Specific Exercises -->
+            <div id="specific-exercises" class="mb-16">
+              <h3 class="text-2xl font-serif font-bold text-sage-800 mb-8">具体康复训练动作</h3>
+
+              <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Range of Motion Exercises -->
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                  <h4 class="text-lg font-semibold text-sage-800 mb-6 flex items-center">
+                    <i class="fas fa-arrows-alt text-blue-500 mr-3"></i>
+                    关节活动度训练
+                  </h4>
+
+                  <div class="space-y-6">
+                    <div class="border-l-4 border-blue-200 pl-4">
+                      <h5 class="font-medium text-sage-700 mb-2">前屈上举</h5>
+                      <div class="space-y-2 text-sm text-sage-600">
+                        <div>
+                          <strong>主动前屈上举：</strong>仰卧位，患侧手臂伸直，缓慢向上举起至最大角度，保持5-10秒
+                        </div>
+                        <div>
+                          <strong>爬墙练习：</strong>面朝墙站立，患侧手指沿墙面缓慢向上爬行，极限位置停留10-30秒
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="border-l-4 border-green-200 pl-4">
+                      <h5 class="font-medium text-sage-700 mb-2">外展</h5>
+                      <div class="space-y-2 text-sm text-sage-600">
+                        <div>
+                          <strong>主动外展：</strong>仰卧位，患侧手臂伸直，缓慢向外侧展开至最大角度
+                        </div>
+                        <div>
+                          <strong>滑轮练习：</strong>门框安装滑轮，双手各拉绳子，健侧手向下拉带动患侧外展
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="border-l-4 border-purple-200 pl-4">
+                      <h5 class="font-medium text-sage-700 mb-2">后伸</h5>
+                      <div class="space-y-2 text-sm text-sage-600">
+                        <div>
+                          <strong>主动后伸：</strong>站立位，患侧手臂伸直，缓慢向后伸展
+                        </div>
+                        <div>
+                          <strong>毛巾操：</strong>双手在背后握毛巾，健侧手向上拉动带动患侧上抬
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="border-l-4 border-orange-200 pl-4">
+                      <h5 class="font-medium text-sage-700 mb-2">内旋与外旋</h5>
+                      <div class="space-y-2 text-sm text-sage-600">
+                        <div>
+                          <strong>内旋：</strong>患侧手臂屈肘90度，前臂置于背后，用健侧手帮助向内旋转
+                        </div>
+                        <div>
+                          <strong>外旋：</strong>患侧手臂屈肘90度，前臂置于前方，用健侧手帮助向外旋转
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Muscle Strength Training -->
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                  <h4 class="text-lg font-semibold text-sage-800 mb-6 flex items-center">
+                    <i class="fas fa-dumbbell text-green-500 mr-3"></i>
+                    肌肉力量训练
+                  </h4>
+
+                  <div class="space-y-6">
+                    <div class="border-l-4 border-green-200 pl-4">
+                      <h5 class="font-medium text-sage-700 mb-2">肩袖肌群训练</h5>
+                      <div class="space-y-2 text-sm text-sage-600">
+                        <div>
+                          <strong>外旋抗阻：</strong>屈肘90度，上臂贴身体，手握弹力带向外旋转对抗阻力
+                        </div>
+                        <div>
+                          <strong>内旋抗阻：</strong>姿势同外旋，前臂向内侧旋转对抗阻力
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="border-l-4 border-blue-200 pl-4">
+                      <h5 class="font-medium text-sage-700 mb-2">三角肌训练</h5>
+                      <div class="space-y-2 text-sm text-sage-600">
+                        <div>
+                          <strong>前平举：</strong>双手持哑铃，手臂伸直，缓慢向前平举至与肩同高
+                        </div>
+                        <div>
+                          <strong>侧平举：</strong>双手持哑铃，手臂伸直，缓慢向两侧平举至与肩同高
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="border-l-4 border-purple-200 pl-4">
+                      <h5 class="font-medium text-sage-700 mb-2">肩胛骨稳定肌群训练</h5>
+                      <div class="space-y-2 text-sm text-sage-600">
+                        <div>
+                          <strong>耸肩：</strong>双肩同时向上耸起，靠近耳朵，保持5秒后放松
+                        </div>
+                        <div>
+                          <strong>肩胛骨后缩：</strong>双肩胛骨同时向后、向中间挤压，保持5秒
+                        </div>
+                        <div>
+                          <strong>俯卧撑：</strong>改良俯卧撑（跪姿），增强肩胛带周围肌群
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Stretching Exercises -->
+              <div class="mt-8 bg-white rounded-xl p-6 shadow-sm">
+                <h4 class="text-lg font-semibold text-sage-800 mb-6 flex items-center">
+                  <i class="fas fa-expand-arrows-alt text-purple-500 mr-3"></i>
+                  牵伸训练
+                </h4>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                  <div class="border border-sage-200 rounded-lg p-4">
+                    <h5 class="font-medium text-sage-700 mb-3 flex items-center">
+                      <i class="fas fa-compress text-blue-500 mr-2"></i>
+                      胸大肌牵伸
+                    </h5>
+                    <div class="space-y-2 text-sm text-sage-600">
+                      <div>
+                        <strong>门框牵伸：</strong>患侧手臂屈肘90度，前臂置于门框上，身体缓慢前倾感受牵拉感
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="border border-sage-200 rounded-lg p-4">
+                    <h5 class="font-medium text-sage-700 mb-3 flex items-center">
+                      <i class="fas fa-compress text-green-500 mr-2"></i>
+                      背阔肌牵伸
+                    </h5>
+                    <div class="space-y-2 text-sm text-sage-600">
+                      <div>
+                        <strong>侧屈牵伸：</strong>患侧手臂上举过头，身体向健侧侧屈感受牵拉感
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="border border-sage-200 rounded-lg p-4">
+                    <h5 class="font-medium text-sage-700 mb-3 flex items-center">
+                      <i class="fas fa-compress text-orange-500 mr-2"></i>
+                      肩袖肌群牵伸
+                    </h5>
+                    <div class="space-y-2 text-sm text-sage-600">
+                      <div>
+                        <strong>交叉内收牵伸：</strong>患侧手臂伸直横过胸前，健侧手在肘部施加压力拉向胸前
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Follow-up and Prognosis -->
+      <section id="follow-up" class="py-16 bg-white">
+        <div class="container mx-auto px-8">
+          <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+              <h2 class="text-3xl font-serif font-bold text-sage-800 mb-4">随访与预后</h2>
+              <p class="text-lg text-sage-600">系统的随访和科学的预后评估是确保治疗效果的重要保障</p>
+            </div>
+
+            <!-- Follow-up Plan -->
+            <div id="follow-up-plan" class="mb-16">
+              <h3 class="text-2xl font-serif font-bold text-sage-800 mb-8">定期随访计划</h3>
+
+              <div class="grid lg:grid-cols-2 gap-8">
+                <div class="space-y-6">
+                  <div class="bg-blue-50 rounded-xl p-6">
+                    <h4 class="text-lg font-semibold text-blue-800 mb-4 flex items-center">
+                      <i class="fas fa-calendar-check text-blue-600 mr-3"></i>
+                      随访频率
+                    </h4>
+                    <div class="space-y-4">
+                      <div class="bg-white rounded-lg p-4">
+                        <div class="flex items-center justify-between mb-2">
+                          <h5 class="font-medium text-blue-700">治疗初期（前3个月）</h5>
+                          <span class="text-sm text-blue-600 bg-blue-100 px-2 py-1 rounded">每2-4周</span>
+                        </div>
+                        <p class="text-sm text-blue-600">病情快速变化期，密切监测疼痛和活动度变化</p>
+                      </div>
+                      <div class="bg-white rounded-lg p-4">
+                        <div class="flex items-center justify-between mb-2">
+                          <h5 class="font-medium text-blue-700">治疗中期（3-6个月）</h5>
+                          <span class="text-sm text-blue-600 bg-blue-100 px-2 py-1 rounded">每4-6周</span>
+                        </div>
+                        <p class="text-sm text-blue-600">病情趋于稳定，评估康复锻炼执行情况</p>
+                      </div>
+                      <div class="bg-white rounded-lg p-4">
+                        <div class="flex items-center justify-between mb-2">
+                          <h5 class="font-medium text-blue-700">治疗后期（6个月以上）</h5>
+                          <span class="text-sm text-blue-600 bg-blue-100 px-2 py-1 rounded">每2-3个月</span>
+                        </div>
+                        <p class="text-sm text-blue-600">功能基本恢复，直至完全康复或症状稳定</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="space-y-6">
+                  <div class="bg-green-50 rounded-xl p-6">
+                    <h4 class="text-lg font-semibold text-green-800 mb-4 flex items-center">
+                      <i class="fas fa-clipboard-check text-green-600 mr-3"></i>
+                      评估指标
+                    </h4>
+                    <div class="space-y-3">
+                      <div class="bg-white rounded-lg p-4">
+                        <h5 class="font-medium text-green-700 mb-2">疼痛评估</h5>
+                        <p class="text-sm text-green-600">VAS或NRS评分，量化疼痛程度</p>
+                      </div>
+                      <div class="bg-white rounded-lg p-4">
+                        <h5 class="font-medium text-green-700 mb-2">关节活动度评估</h5>
+                        <p class="text-sm text-green-600">量角器测量主动和被动活动范围</p>
+                      </div>
+                      <div class="bg-white rounded-lg p-4">
+                        <h5 class="font-medium text-green-700 mb-2">功能评估</h5>
+                        <p class="text-sm text-green-600">Constant-Murley评分，ASES评分</p>
+                      </div>
+                      <div class="bg-white rounded-lg p-4">
+                        <h5 class="font-medium text-green-700 mb-2">主观感受</h5>
+                        <p class="text-sm text-green-600">治疗效果评价，日常生活困难</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-8 bg-sage-50 rounded-xl p-6">
+                <h4 class="text-lg font-semibold text-sage-800 mb-4">随访记录与调整策略</h4>
+                <div class="bg-white rounded-lg p-4">
+                  <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                      <h5 class="font-medium text-sage-700 mb-3">记录内容</h5>
+                      <ul class="space-y-1 text-sm text-sage-600">
+                        <li class="flex items-start space-x-2">
+                          <div class="w-2 h-2 bg-teal-400 rounded-full mt-2"></div>
+                          <span>每次随访各项指标详细记录</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                          <div class="w-2 h-2 bg-teal-400 rounded-full mt-2"></div>
+                          <span>建立治疗前后对比档案</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                          <div class="w-2 h-2 bg-teal-400 rounded-full mt-2"></div>
+                          <span>患者主观症状变化描述</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h5 class="font-medium text-sage-700 mb-3">调整依据</h5>
+                      <ul class="space-y-1 text-sm text-sage-600">
+                        <li class="flex items-start space-x-2">
+                          <div class="w-2 h-2 bg-teal-400 rounded-full mt-2"></div>
+                          <span>根据疼痛和活动度变化调整治疗方案</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                          <div class="w-2 h-2 bg-teal-400 rounded-full mt-2"></div>
+                          <span>康复锻炼进度和效果的反馈</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                          <div class="w-2 h-2 bg-teal-400 rounded-full mt-2"></div>
+                          <span>患者依从性和主观感受</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Prognosis -->
+            <div id="prognosis" class="mb-16">
+              <h3 class="text-2xl font-serif font-bold text-sage-800 mb-8">预后评估</h3>
+
+              <div class="grid lg:grid-cols-2 gap-8">
+                <div class="bg-green-50 rounded-xl p-6">
+                  <h4 class="text-lg font-semibold text-green-800 mb-4 flex items-center">
+                    <i class="fas fa-thumbs-up text-green-600 mr-3"></i>
+                    良好预后因素
+                  </h4>
+                  <div class="space-y-3">
+                    <div class="bg-white rounded-lg p-4">
+                      <div class="flex items-start space-x-3">
+                        <div class="w-3 h-3 bg-green-400 rounded-full mt-2"></div>
+                        <div>
+                          <h5 class="font-medium text-green-700 mb-1">早期诊断和干预</h5>
+                          <p class="text-sm text-green-600">疼痛期即开始规范治疗的患者预后更好</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="bg-white rounded-lg p-4">
+                      <div class="flex items-start space-x-3">
+                        <div class="w-3 h-3 bg-green-400 rounded-full mt-2"></div>
+                        <div>
+                          <h5 class="font-medium text-green-700 mb-1">良好治疗依从性</h5>
+                          <p class="text-sm text-green-600">坚持康复锻炼的患者功能恢复更快、更完全</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="bg-white rounded-lg p-4">
+                      <div class="flex items-start space-x-3">
+                        <div class="w-3 h-3 bg-green-400 rounded-full mt-2"></div>
+                        <div>
+                          <h5 class="font-medium text-green-700 mb-1">无严重合并症</h5>
+                          <p class="text-sm text-green-600">不伴糖尿病、甲状腺疾病等系统性疾病</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="bg-white rounded-lg p-4">
+                      <div class="flex items-start space-x-3">
+                        <div class="w-3 h-3 bg-green-400 rounded-full mt-2"></div>
+                        <div>
+                          <h5 class="font-medium text-green-700 mb-1">年轻患者</h5>
+                          <p class="text-sm text-green-600">组织修复能力强，恢复速度通常更快</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-red-50 rounded-xl p-6">
+                  <h4 class="text-lg font-semibold text-red-800 mb-4 flex items-center">
+                    <i class="fas fa-exclamation-triangle text-red-600 mr-3"></i>
+                    不良预后因素
+                  </h4>
+                  <div class="space-y-3">
+                    <div class="bg-white rounded-lg p-4">
+                      <div class="flex items-start space-x-3">
+                        <div class="w-3 h-3 bg-red-400 rounded-full mt-2"></div>
+                        <div>
+                          <h5 class="font-medium text-red-700 mb-1">糖尿病</h5>
+                          <p class="text-sm text-red-600">风险高，病程长，治疗反应较差</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="bg-white rounded-lg p-4">
+                      <div class="flex items-start space-x-3">
+                        <div class="w-3 h-3 bg-red-400 rounded-full mt-2"></div>
+                        <div>
+                          <h5 class="font-medium text-red-700 mb-1">创伤后冻结肩</h5>
+                          <p class="text-sm text-red-600">恢复过程复杂漫长</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="bg-white rounded-lg p-4">
+                      <div class="flex items-start space-x-3">
+                        <div class="w-3 h-3 bg-red-400 rounded-full mt-2"></div>
+                        <div>
+                          <h5 class="font-medium text-red-700 mb-1">治疗不及时或不规范</h5>
+                          <p class="text-sm text-red-600">易遗留永久性功能障碍</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-8 bg-sage-50 rounded-xl p-6">
+                <h4 class="text-lg font-semibold text-sage-800 mb-4">长期管理建议</h4>
+                <div class="bg-white rounded-lg p-4">
+                  <div class="grid md:grid-cols-2 gap-6">
+                    <div class="space-y-4">
+                      <div class="flex items-start space-x-3">
+                        <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center">
+                          <i class="fas fa-running text-blue-600 text-sm"></i>
+                        </div>
+                        <div>
+                          <h5 class="font-medium text-sage-700 mb-1">保持肩部活动</h5>
+                          <p class="text-sm text-sage-600">日常生活中有意识保持肩关节充分活动</p>
+                        </div>
+                      </div>
+                      <div class="flex items-start space-x-3">
+                        <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center">
+                          <i class="fas fa-dumbbell text-green-600 text-sm"></i>
+                        </div>
+                        <div>
+                          <h5 class="font-medium text-sage-700 mb-1">坚持适度锻炼</h5>
+                          <p class="text-sm text-sage-600">肩部力量训练和牵伸练习作为日常锻炼一部分</p>
+                        </div>
+                      </div>
+                      <div class="flex items-start space-x-3">
+                        <div class="w-8 h-8 bg-orange-100 rounded-full flex items-center justify-center">
+                          <i class="fas fa-thermometer-half text-orange-600 text-sm"></i>
+                        </div>
+                        <div>
+                          <h5 class="font-medium text-sage-700 mb-1">注意肩部保暖</h5>
+                          <p class="text-sm text-sage-600">避免肩部受凉，天气变化时适当热敷</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="space-y-4">
+                      <div class="flex items-start space-x-3">
+                        <div class="w-8 h-8 bg-red-100 rounded-full flex items-center justify-center">
+                          <i class="fas fa-shield-alt text-red-600 text-sm"></i>
+                        </div>
+                        <div>
+                          <h5 class="font-medium text-sage-700 mb-1">避免过度劳损</h5>
+                          <p class="text-sm text-sage-600">体力劳动或运动时注意保护肩部</p>
+                        </div>
+                      </div>
+                      <div class="flex items-start space-x-3">
+                        <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center">
+                          <i class="fas fa-stethoscope text-purple-600 text-sm"></i>
+                        </div>
+                        <div>
+                          <h5 class="font-medium text-sage-700 mb-1">定期复查</h5>
+                          <p class="text-sm text-sage-600">有复发风险的患者（如糖尿病）定期检查</p>
+                        </div>
+                      </div>
+                      <div class="flex items-start space-x-3">
+                        <div class="w-8 h-8 bg-teal-100 rounded-full flex items-center justify-center">
+                          <i class="fas fa-brain text-teal-600 text-sm"></i>
+                        </div>
+                        <div>
+                          <h5 class="font-medium text-sage-700 mb-1">持续关注</h5>
+                          <p class="text-sm text-sage-600">早期发现问题，及时处理预防复发</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <p class="text-xs text-sage-500 mt-4">
+                  参考文献：<a href="https://www.haodf.com/citiao/jibing-jianzhouyan.html" class="citation-link" target="_blank">好大夫在线-肩周炎</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="bg-sage-800 text-white py-12">
+        <div class="container mx-auto px-8">
+          <div class="max-w-4xl mx-auto text-center">
+            <h3 class="text-2xl font-serif font-bold mb-4">综合治疗方案总结</h3>
+            <p class="text-sage-200 mb-8 leading-relaxed">
+              通过多学科协作、分阶段个体化的综合治疗策略，结合规范化康复锻炼，
+              旨在最大程度地缓解患者痛苦，恢复肩关节功能，并最终改善其生活质量
+            </p>
+
+            <div class="grid md:grid-cols-4 gap-6 mb-8">
+              <div class="text-center">
+                <div class="w-16 h-16 bg-teal-600 rounded-full flex items-center justify-center mx-auto mb-3">
+                  <i class="fas fa-pills text-white text-xl"></i>
+                </div>
+                <h4 class="font-semibold mb-2">疼痛控制</h4>
+                <p class="text-sm text-sage-300">药物与物理治疗</p>
+              </div>
+              <div class="text-center">
+                <div class="w-16 h-16 bg-teal-600 rounded-full flex items-center justify-center mx-auto mb-3">
+                  <i class="fas fa-arrows-alt text-white text-xl"></i>
+                </div>
+                <h4 class="font-semibold mb-2">关节活动</h4>
+                <p class="text-sm text-sage-300">手法与康复训练</p>
+              </div>
+              <div class="text-center">
+                <div class="w-16 h-16 bg-teal-600 rounded-full flex items-center justify-center mx-auto mb-3">
+                  <i class="fas fa-dumbbell text-white text-xl"></i>
+                </div>
+                <h4 class="font-semibold mb-2">力量恢复</h4>
+                <p class="text-sm text-sage-300">渐进性抗阻训练</p>
+              </div>
+              <div class="text-center">
+                <div class="w-16 h-16 bg-teal-600 rounded-full flex items-center justify-center mx-auto mb-3">
+                  <i class="fas fa-heart text-white text-xl"></i>
+                </div>
+                <h4 class="font-semibold mb-2">生活质量</h4>
+                <p class="text-sm text-sage-300">功能与心理支持</p>
+              </div>
+            </div>
+
+            <div class="border-t border-sage-700 pt-8">
+              <p class="text-sage-300 text-sm">
+                本方案基于最新权威指南和临床实践制定，请在专业医师指导下实施
+              </p>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Mobile TOC Toggle -->
+    <button id="tocToggle" class="fixed top-4 left-4 z-50 lg:hidden bg-teal-600 text-white p-3 rounded-full shadow-lg">
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <script>
+        // Initialize Mermaid
+        mermaid.initialize({ 
+            startOnLoad: true,
+            theme: 'base',
+            themeVariables: {
+                // 主要颜色配置 - 确保高对比度
+                primaryColor: '#ffffff',
+                primaryTextColor: '#1e293b',
+                primaryBorderColor: '#334155',
+                lineColor: '#475569',
+                secondaryColor: '#f8fafc',
+                tertiaryColor: '#f1f5f9',
+                background: '#ffffff',
+                mainBkg: '#ffffff',
+                secondaryBkg: '#f8fafc',
+                tertiaryBkg: '#f1f5f9',
+                
+                // 节点颜色配置 - 确保对比度
+                primaryBorderColor: '#334155',
+                primaryTextColor: '#1e293b',
+                secondaryBorderColor: '#475569',
+                secondaryTextColor: '#1e293b',
+                tertiaryBorderColor: '#64748b',
+                tertiaryTextColor: '#1e293b',
+                
+                // 特殊节点颜色 - 高对比度配色
+                cScale0: '#fef2f2',  // 浅红背景
+                cScale1: '#f0f9ff',  // 浅蓝背景  
+                cScale2: '#f0fdf4',  // 浅绿背景
+                cScale3: '#fffbeb',  // 浅黄背景
+                cScale4: '#fdf4ff',  // 浅紫背景
+                
+                // 文本和边框
+                nodeBorder: '#334155',
+                clusterBkg: '#f8fafc',
+                clusterBorder: '#e2e8f0',
+                defaultLinkColor: '#475569',
+                titleColor: '#1e293b',
+                edgeLabelBackground: '#ffffff',
+                
+                // 确保文本可读性
+                nodeTextColor: '#1e293b',
+                textColor: '#1e293b'
+            },
+            flowchart: {
+                useMaxWidth: false,
+                htmlLabels: true,
+                curve: 'basis',
+                padding: 20
+            },
+            fontFamily: 'Inter, sans-serif',
+            fontSize: 13
+        });
+
+        // Initialize Mermaid Controls for zoom and pan
+        function initializeMermaidControls() {
+            const containers = document.querySelectorAll('.mermaid-container');
+
+            containers.forEach(container => {
+            const mermaidElement = container.querySelector('.mermaid');
+            let scale = 1;
+            let isDragging = false;
+            let startX, startY, translateX = 0, translateY = 0;
+
+            // 触摸相关状态
+            let isTouch = false;
+            let touchStartTime = 0;
+            let initialDistance = 0;
+            let initialScale = 1;
+            let isPinching = false;
+
+            // Zoom controls
+            const zoomInBtn = container.querySelector('.zoom-in');
+            const zoomOutBtn = container.querySelector('.zoom-out');
+            const resetBtn = container.querySelector('.reset-zoom');
+            const fullscreenBtn = container.querySelector('.fullscreen');
+
+            function updateTransform() {
+                mermaidElement.style.transform = `translate(${translateX}px, ${translateY}px) scale(${scale})`;
+
+                if (scale > 1) {
+                container.classList.add('zoomed');
+                } else {
+                container.classList.remove('zoomed');
+                }
+
+                mermaidElement.style.cursor = isDragging ? 'grabbing' : 'grab';
+            }
+
+            if (zoomInBtn) {
+                zoomInBtn.addEventListener('click', () => {
+                scale = Math.min(scale * 1.25, 4);
+                updateTransform();
+                });
+            }
+
+            if (zoomOutBtn) {
+                zoomOutBtn.addEventListener('click', () => {
+                scale = Math.max(scale / 1.25, 0.3);
+                if (scale <= 1) {
+                    translateX = 0;
+                    translateY = 0;
+                }
+                updateTransform();
+                });
+            }
+
+            if (resetBtn) {
+                resetBtn.addEventListener('click', () => {
+                scale = 1;
+                translateX = 0;
+                translateY = 0;
+                updateTransform();
+                });
+            }
+
+            if (fullscreenBtn) {
+                fullscreenBtn.addEventListener('click', () => {
+                if (container.requestFullscreen) {
+                    container.requestFullscreen();
+                } else if (container.webkitRequestFullscreen) {
+                    container.webkitRequestFullscreen();
+                } else if (container.msRequestFullscreen) {
+                    container.msRequestFullscreen();
+                }
+                });
+            }
+
+            // Mouse Events
+            mermaidElement.addEventListener('mousedown', (e) => {
+                if (isTouch) return; // 如果是触摸设备，忽略鼠标事件
+
+                isDragging = true;
+                startX = e.clientX - translateX;
+                startY = e.clientY - translateY;
+                mermaidElement.style.cursor = 'grabbing';
+                updateTransform();
+                e.preventDefault();
+            });
+
+            document.addEventListener('mousemove', (e) => {
+                if (isDragging && !isTouch) {
+                translateX = e.clientX - startX;
+                translateY = e.clientY - startY;
+                updateTransform();
+                }
+            });
+
+            document.addEventListener('mouseup', () => {
+                if (isDragging && !isTouch) {
+                isDragging = false;
+                mermaidElement.style.cursor = 'grab';
+                updateTransform();
+                }
+            });
+
+            document.addEventListener('mouseleave', () => {
+                if (isDragging && !isTouch) {
+                isDragging = false;
+                mermaidElement.style.cursor = 'grab';
+                updateTransform();
+                }
+            });
+
+            // 获取两点之间的距离
+            function getTouchDistance(touch1, touch2) {
+                return Math.hypot(
+                touch2.clientX - touch1.clientX,
+                touch2.clientY - touch1.clientY
+                );
+            }
+
+            // Touch Events - 触摸事件处理
+            mermaidElement.addEventListener('touchstart', (e) => {
+                isTouch = true;
+                touchStartTime = Date.now();
+
+                if (e.touches.length === 1) {
+                // 单指拖动
+                isPinching = false;
+                isDragging = true;
+
+                const touch = e.touches[0];
+                startX = touch.clientX - translateX;
+                startY = touch.clientY - translateY;
+
+                } else if (e.touches.length === 2) {
+                // 双指缩放
+                isPinching = true;
+                isDragging = false;
+
+                const touch1 = e.touches[0];
+                const touch2 = e.touches[1];
+                initialDistance = getTouchDistance(touch1, touch2);
+                initialScale = scale;
+                }
+
+                e.preventDefault();
+            }, { passive: false });
+
+            mermaidElement.addEventListener('touchmove', (e) => {
+                if (e.touches.length === 1 && isDragging && !isPinching) {
+                // 单指拖动
+                const touch = e.touches[0];
+                translateX = touch.clientX - startX;
+                translateY = touch.clientY - startY;
+                updateTransform();
+
+                } else if (e.touches.length === 2 && isPinching) {
+                // 双指缩放
+                const touch1 = e.touches[0];
+                const touch2 = e.touches[1];
+                const currentDistance = getTouchDistance(touch1, touch2);
+
+                if (initialDistance > 0) {
+                    const newScale = Math.min(Math.max(
+                    initialScale * (currentDistance / initialDistance),
+                    0.3
+                    ), 4);
+                    scale = newScale;
+                    updateTransform();
+                }
+                }
+
+                e.preventDefault();
+            }, { passive: false });
+
+            mermaidElement.addEventListener('touchend', (e) => {
+                // 重置状态
+                if (e.touches.length === 0) {
+                isDragging = false;
+                isPinching = false;
+                initialDistance = 0;
+
+                // 延迟重置isTouch，避免鼠标事件立即触发
+                setTimeout(() => {
+                    isTouch = false;
+                }, 100);
+                } else if (e.touches.length === 1 && isPinching) {
+                // 从双指变为单指，切换为拖动模式
+                isPinching = false;
+                isDragging = true;
+
+                const touch = e.touches[0];
+                startX = touch.clientX - translateX;
+                startY = touch.clientY - translateY;
+                }
+
+                updateTransform();
+            });
+
+            mermaidElement.addEventListener('touchcancel', (e) => {
+                isDragging = false;
+                isPinching = false;
+                initialDistance = 0;
+
+                setTimeout(() => {
+                isTouch = false;
+                }, 100);
+
+                updateTransform();
+            });
+
+            // Enhanced wheel zoom with better center point handling
+            container.addEventListener('wheel', (e) => {
+                e.preventDefault();
+                const rect = container.getBoundingClientRect();
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+
+                const delta = e.deltaY > 0 ? 0.9 : 1.1;
+                const newScale = Math.min(Math.max(scale * delta, 0.3), 4);
+
+                // Adjust translation to zoom towards center
+                if (newScale !== scale) {
+                const scaleDiff = newScale / scale;
+                translateX = translateX * scaleDiff;
+                translateY = translateY * scaleDiff;
+                scale = newScale;
+
+                if (scale <= 1) {
+                    translateX = 0;
+                    translateY = 0;
+                }
+
+                updateTransform();
+                }
+            });
+
+            // Initialize display
+            updateTransform();
+            });
+        }
+
+        // Table of Contents functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const tocLinks = document.querySelectorAll('.toc-link');
+            const sections = document.querySelectorAll('section[id], div[id]');
+            const tocToggle = document.getElementById('tocToggle');
+            const tocFixed = document.querySelector('.toc-fixed');
+
+            // Mobile TOC toggle
+            tocToggle.addEventListener('click', function() {
+                tocFixed.classList.toggle('open');
+            });
+
+            // Close TOC when clicking outside on mobile
+            document.addEventListener('click', function(e) {
+                if (window.innerWidth <= 1024) {
+                    if (!tocFixed.contains(e.target) && !tocToggle.contains(e.target)) {
+                        tocFixed.classList.remove('open');
+                    }
+                }
+            });
+
+            // Smooth scrolling for TOC links
+            tocLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    const targetElement = document.getElementById(targetId);
+                    
+                    if (targetElement) {
+                        const offsetTop = targetElement.offsetTop - 20;
+                        window.scrollTo({
+                            top: offsetTop,
+                            behavior: 'smooth'
+                        });
+                        
+                        // Close mobile TOC
+                        if (window.innerWidth <= 1024) {
+                            tocFixed.classList.remove('open');
+                        }
+                    }
+                });
+            });
+
+            // Active section highlighting
+            function highlightActiveSection() {
+                const scrollPos = window.scrollY + 100;
+                
+                sections.forEach(section => {
+                    const top = section.offsetTop;
+                    const bottom = top + section.offsetHeight;
+                    
+                    if (scrollPos >= top && scrollPos < bottom) {
+                        tocLinks.forEach(link => link.classList.remove('active'));
+                        const activeLink = document.querySelector(`.toc-link[href="#${section.id}"]`);
+                        if (activeLink) {
+                            activeLink.classList.add('active');
+                        }
+                    }
+                });
+            }
+
+            // Update active section on scroll
+            window.addEventListener('scroll', highlightActiveSection);
+            
+            // Initial highlight
+            highlightActiveSection();
+
+            // Initialize mermaid interactions
+            initializeMermaidControls();
+        });
+    </script>
+  
+
+</body></html>
